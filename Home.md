@@ -104,10 +104,6 @@ npm start
 
 The project is deployed and available at: **[https://f1.dawidolko.pl](https://f1.dawidolko.pl)**
 
-## 🖼️ Preview
-
-[<img src="img/f1.dawidolko.pl_.png" width="80%" alt="F1 Website Preview"/>](img/f1.dawidolko.pl_.png)
-
 ## 🤝 Contributing
 
 Contributions are highly welcomed! Here's how you can help:
