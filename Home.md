@@ -1,72 +1,37 @@
-# F1Zone Project HTML CSS JS SASS
+# F1 Zone
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/Build.yml?label=build&logo=github)](https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/actions)
-[![License](https://img.shields.io/github/license/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS)](https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS?style=social)](https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/stargazers)
+F1 Zone is an unofficial demo poster shop for Formula 1 fans, built with plain HTML, SCSS and vanilla JavaScript. Nothing is for sale, and the site is not affiliated with Formula 1, the FIA or any team.
 
-## Overview
+The catalogue of 24 car, circuit, helmet and detail posters lives in one JavaScript data file. The listing, the product modal and the cart all read from it, and the cart keeps its contents in the browser's `localStorage`.
 
-A comprehensive Formula 1 enthusiast website featuring race schedules, driver standings, team information, and interactive elements. Built with modern web technologies including HTML5, CSS3, JavaScript, and SASS, this project delivers an immersive F1 experience with responsive design and dynamic content.
+**Live demo:** https://f1.dawidolko.pl
 
-### Key Features
+## Features
 
-- 🏎️ **Race Calendar** - Complete F1 season schedule and results
-- 🏆 **Driver Standings** - Live rankings and statistics
-- 🏁 **Team Information** - Detailed team profiles and data
-- 📱 **Responsive Design** - Works on all devices
-- 🎨 **SASS Styling** - Modular and maintainable CSS architecture
-- ⚡ **Dynamic Content** - Interactive JavaScript features
-- 🎯 **Modern UI/UX** - Clean and engaging interface
-- 📊 **Statistics & Analytics** - Comprehensive race data
+- Poster grid with category filters (cars, circuits, helmets, details), a search box and a "view more" button
+- Bestseller slider and collection tiles that jump to a filtered grid
+- Product modal with a full-size image and hover zoom
+- Cart on a separate page (`cart.html`) that survives closing the tab, with live quantity and total in the navigation
+- "Item already exists in cart" message instead of adding a duplicate
+- Demo checkout form: it only checks that every field is filled, then clears the cart (no payment, no backend)
+- Credits page listing the author, source and licence of every photo
+- Accessibility panel (text size, contrast, font, motion) on every page
 
-## Technology Stack
+## Tech stack
 
-- **HTML5** - Markup structure
-- **CSS3** - Styling and animations
-- **JavaScript** - Interactive functionality
-- **SASS** - CSS preprocessing
-- **Responsive Design** - Mobile-first approach
+- HTML5, three pages: `index.html`, `cart.html`, `credits.html` (plus `404.html`)
+- SCSS sources in `sass/`, compiled CSS in `css/`
+- Vanilla JavaScript, no framework and no package.json
+- AVIF and WebP images, self-hosted Oswald and Roboto fonts, Font Awesome Free icons
 
-## Project Structure
+## Photos and licence
 
-```
-F1Zone-Project-HTML-CSS-JS-SASS/
-├── src/
-│   ├── html/
-│   ├── scss/
-│   ├── js/
-│   └── assets/
-├── dist/
-└── README.md
-```
+The photos come from Wikimedia Commons under CC0, CC BY and CC BY-SA licences. [CREDITS.md](https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/blob/main/CREDITS.md) and the site's [credits page](https://f1.dawidolko.pl/credits.html) name every author, source, licence and change. The code is MIT ([LICENSE](https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/blob/main/LICENSE)); the photos keep their own licences.
 
-## Quick Start
+## Pages
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS.git
-
-# Navigate to project
-cd F1Zone-Project-HTML-CSS-JS-SASS
-
-# Install dependencies
-npm install
-
-# Compile SASS
-npm run sass
-
-# Run development server
-npm start
-
-# Build for production
-npm run build
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
