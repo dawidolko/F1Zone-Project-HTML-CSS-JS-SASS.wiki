@@ -1,5 +1,7 @@
 # F1 Zone
 
+![F1 Zone: a picture of the project above a band with its logo, its name and f1.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/images/banner.jpg)
+
 F1 Zone is an unofficial demo poster shop for Formula 1 fans, built with plain HTML, SCSS and vanilla JavaScript. Nothing is for sale, and the site is not affiliated with Formula 1, the FIA or any team.
 
 The catalogue of 24 car, circuit, helmet and detail posters lives in one JavaScript data file. The listing, the product modal and the cart all read from it, and the cart keeps its contents in the browser's `localStorage`.
@@ -16,6 +18,8 @@ The catalogue of 24 car, circuit, helmet and detail posters lives in one JavaScr
 - Demo checkout form: it only checks that every field is filled, then clears the cart (no payment, no backend)
 - Credits page listing the author, source and licence of every photo
 - Accessibility panel (text size, contrast, font, motion) on every page
+
+![F1 Zone on a desktop screen](https://raw.githubusercontent.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/main/docs/readme/desktop.webp)
 
 ## Tech stack
 

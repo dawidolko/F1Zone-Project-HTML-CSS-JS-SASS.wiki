@@ -19,6 +19,8 @@ python3 -m http.server   # then open http://localhost:8000
 
 Opening `index.html` directly also works for the shop itself, but a few root-relative files will not load.
 
+<img src="https://raw.githubusercontent.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS/main/docs/readme/mobile.webp" alt="F1 Zone on a phone" width="300">
+
 ## Change the styles
 
 Edit the files the pages actually load:
